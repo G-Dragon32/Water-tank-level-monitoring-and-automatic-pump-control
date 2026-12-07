@@ -1,0 +1,20 @@
+Hop TramBom - danh sach khoi (mm). Toa do tam tinh theo goc duoi-trai cua PCB; nap o tu the in (mat ngoai up xuong).
+
+Vat the | Khoi | Loai | Kich thuoc X x Y x Z | Tam X, Y, Z | File
+Than | Day hop | khoi dac (part) | 116.41 x 103.88 x 2.4 | 49.305, 48.54, 1.2 | Than_00_Day_hop.stl
+Than | Thanh hop | khoi dac (part) | 116.41 x 103.88 x 45.0 | 49.305, 48.54, 22.5 | Than_01_Thanh_hop.stl
+Than | Tru bat nap x4 | khoi dac (part) | 112.81 x 100.28 x 45.0 | 49.305, 48.54, 22.5 | Than_02_Tru_bat_nap_x4.stl
+Than | Tru do PCB x4 | khoi dac (part) | 94.44 x 92.92 x 7.4 | 49.31, 48.54, 3.7 | Than_03_Tru_do_PCB_x4.stl
+Than | CAT - Lo vit PCB M3 x4 | khoi cat (negative part) | 90.24 x 88.72 x 7.4 | 49.31, 48.54, 4.7 | Than_04_CAT_Lo_vit_PCB_M3_x4.stl
+Than | CAT - Lo vit nap M3 x4 | khoi cat (negative part) | 108.91 x 96.38 x 12.5 | 49.305, 48.54, 39.25 | Than_05_CAT_Lo_vit_nap_M3_x4.stl
+Than | CAT - Cua USB-C | khoi cat (negative part) | 3.9 x 13.0 x 9.0 | -7.95, 67.08, 14.5 | Than_06_CAT_Cua_USB_C.stl
+Than | CAT - Cua jack J2 que do | khoi cat (negative part) | 14.4 x 3.9 x 17.0 | 13.745, -2.45, 17.5 | Than_07_CAT_Cua_jack_J2_que_do.stl
+Than | CAT - Khe day J1 bom | khoi cat (negative part) | 3.9 x 18.5 x 8.0 | 106.56, 47.25, 13.5 | Than_08_CAT_Khe_day_J1_bom.stl
+Nap | Tam nap | khoi dac (part) | 116.41 x 103.88 x 3.0 | 49.305, -48.54, 1.5 | Nap_00_Tam_nap.stl
+Nap | Go dinh vi nap | khoi dac (part) | 111.01 x 98.48 x 3.5 | 49.305, -48.54, 4.25 | Nap_01_Go_dinh_vi_nap.stl
+Nap | Tru bat man hinh x4 | khoi dac (part) | 73.26 x 42.72 x 3.3 | 40.63, -57.66, 4.15 | Nap_02_Tru_bat_man_hinh_x4.stl
+Nap | Ong dan sang LED x2 | khoi dac (part) | 16.36 x 8.47 x 24.5 | 55.6, -84.835, 14.75 | Nap_03_Ong_dan_sang_LED_x2.stl
+Nap | CAT - Cua so man hinh | khoi cat (negative part) | 50.46 x 38.22 x 3.5 | 37.74, -57.66, 1.75 | Nap_04_CAT_Cua_so_man_hinh.stl
+Nap | CAT - Lo vit nap x4 | khoi cat (negative part) | 109.51 x 96.98 x 4.0 | 49.305, -48.54, 2.0 | Nap_05_CAT_Lo_vit_nap_x4.stl
+Nap | CAT - Lo LED x2 | khoi cat (negative part) | 13.56 x 5.67 x 27.5 | 55.6, -84.835, 13.75 | Nap_06_CAT_Lo_LED_x2.stl
+Nap | CAT - Lo vit man hinh M3 x4 | khoi cat (negative part) | 70.06 x 39.52 x 5.5 | 40.63, -57.66, 3.55 | Nap_07_CAT_Lo_vit_man_hinh_M3_x4.stl
